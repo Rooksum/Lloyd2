@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18009464307"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18009464307');
+</script>
+<title>The Lloyd Self Storage | Climate Controlled Storage in Evansville, IN</title>
+<meta name="description" content="Brand-new climate-controlled & drive-up self storage in Evansville, IN. Rent 100% online, 50% off your first 2 months. Units from $59/mo.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lloydstorage.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Lloyd Self Storage">
+<meta property="og:title" content="The Lloyd Self Storage | Evansville, IN">
+<meta property="og:description" content="Brand-new climate-controlled & drive-up self storage in Evansville, IN. Rent 100% online — 50% off your first 2 months.">
+<meta property="og:image" content="images/office-sign.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SelfStorage",
+  "name": "The Lloyd Self Storage",
+  "image": "images/office-sign.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "111 W Division St",
+    "addressLocality": "Evansville",
+    "addressRegion": "IN",
+    "postalCode": "47710",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-812-975-7867",
+  "email": "support@lloydstorage.com",
+  "url": "https://lloydstorage.com",
+  "priceRange": "$59-$179",
+  "openingHours": "Mo-Su 06:00-22:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "42"
+  }
+}
+</script>
+<script src="./support.js"></script>
+<meta name="ext-resource-dependency" content="images/drone-3.jpg">
+<meta name="ext-resource-dependency" content="images/drone-5.jpg">
+<meta name="ext-resource-dependency" content="images/drone-6.jpg">
+<meta name="ext-resource-dependency" content="images/drone-7.jpg">
+<meta name="ext-resource-dependency" content="images/drone-8.jpg">
+<meta name="ext-resource-dependency" content="images/expressway-flags.jpg">
+<meta name="ext-resource-dependency" content="images/lloyd-8.jpg">
+<meta name="ext-resource-dependency" content="images/lloyd-9.jpg">
+<meta name="ext-resource-dependency" content="images/lloyd-10.jpg">
+<meta name="ext-resource-dependency" content="images/signage-howto.jpg">
+<meta name="ext-resource-dependency" content="images/office-sign.jpg">
+</head>
+<body>
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect width="100" height="100" fill="#04323b"/>
+<rect x="30" y="33" width="40" height="34" rx="5" fill="#14B4CE"/>
+<rect x="30" y="59" width="40" height="8" fill="#FFD400"/>
+<text x="50" y="52" font-family="Arial, sans-serif" font-weight="800" font-size="20" fill="#ffffff" text-anchor="middle">LLOYD</text>
+</svg>
+</template>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:'Barlow',system-ui,sans-serif;color:#1B2327;background:#fff;-webkit-font-smoothing:antialiased}
+  ::selection{background:#FFD400;color:#1B2327}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes lbIn{from{opacity:0}to{opacity:1}}
+  img{max-width:100%}
+  /* ===== Responsive / mobile ===== */
+  @media (max-width: 880px){
+    [style*="grid-template-columns: repeat(5, 1fr)"]{grid-template-columns:repeat(3,1fr)!important}
+    [style*="grid-template-columns: repeat(4, 1fr)"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="grid-template-columns: 1.3fr 1fr 1fr 1.1fr"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="font-size: 56px"]{font-size:42px!important;line-height:1.04!important}
+  }
+  @media (max-width: 620px){
+    [style*="grid-template-columns: repeat(5, 1fr)"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="grid-template-columns: repeat(4, 1fr)"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns: 1.4fr 1fr 1fr"]{grid-template-columns:repeat(2,1fr)!important}
+    [style*="grid-template-columns: 1fr 1.1fr"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns: 150px 1fr 130px"]{grid-template-columns:1fr!important;gap:10px!important}
+    [style*="grid-template-columns:200px 1fr 130px"]{grid-template-columns:1fr!important;gap:14px!important}
+    [style*="height: 30px; display: flex"]{display:none!important}
+    [style*="grid-template-columns: 1fr 1fr"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns: 1.2fr 1fr"]{grid-template-columns:1fr!important}
+    [style*="grid-template-columns: 1.3fr 1fr 1fr 1.1fr"]{grid-template-columns:1fr!important}
+    [style*="font-size: 56px"]{font-size:33px!important;line-height:1.06!important}
+    [style*="font-size: 48px"]{font-size:30px!important}
+    [style*="font-size: 42px"]{font-size:27px!important}
+    header nav button{display:none!important}
+    header nav a[href*="storageaffiliatepayments"]{display:none!important}
+    header nav a{font-size:14px!important;padding:8px 11px!important}
+    [style*="text-align: right"]{text-align:left!important}
+  }
+</style>
+</helmet>
+
+<div style="min-height:100vh;background:#fff;padding-bottom:46px">
+
+  <!-- ============ HEADER ============ -->
+  <header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #E2E7E9">
+    <div style="max-width:1200px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:18px">
+      <div onClick="{{ goHome }}" style="cursor:pointer;display:flex;align-items:center;gap:11px">
+        <div style="background:#14B4CE;border-radius:9px;overflow:hidden;border:2px solid #0B7E93;box-shadow:0 2px 6px rgba(11,126,147,.25)">
+          <div style="padding:5px 11px 4px;display:flex;flex-direction:column;line-height:.82">
+            <span style="font-family:'Barlow Condensed';font-weight:800;font-size:21px;letter-spacing:.04em;color:#fff;text-shadow:0 1px 0 rgba(4,50,59,.35)">LLOYD</span>
+            <span style="font-family:'Barlow Condensed';font-weight:700;font-size:11px;letter-spacing:.06em;color:#fff;text-shadow:0 1px 0 rgba(4,50,59,.35)">SELF STORAGE</span>
+          </div>
+          <div style="background:#FFD400;height:5px"></div>
+        </div>
+      </div>
+
+      <nav style="margin-left:auto;display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end">
+        <button onClick="{{ goSizes }}" style="background:none;border:none;cursor:pointer;font-family:'Barlow';font-weight:600;font-size:15px;color:#3D464B;padding:9px 13px;border-radius:7px">Sizes &amp; Prices</button>
+        <button onClick="{{ goPhotos }}" style="background:none;border:none;cursor:pointer;font-family:'Barlow';font-weight:600;font-size:15px;color:#3D464B;padding:9px 13px;border-radius:7px">Photos</button>
+        <button onClick="{{ goDir }}" style="background:none;border:none;cursor:pointer;font-family:'Barlow';font-weight:600;font-size:15px;color:#3D464B;padding:9px 13px;border-radius:7px">Directions</button>
+        <button onClick="{{ goUnitMap }}" style="background:none;border:none;cursor:pointer;font-family:'Barlow';font-weight:600;font-size:15px;color:#3D464B;padding:9px 13px;border-radius:7px">Unit Map</button>
+        <button onClick="{{ goFaq }}" style="background:none;border:none;cursor:pointer;font-family:'Barlow';font-weight:600;font-size:15px;color:#3D464B;padding:9px 13px;border-radius:7px">FAQ</button>
+        <a href="{{ PAY }}" target="_blank" rel="noopener" style="text-decoration:none;font-family:'Barlow';font-weight:600;font-size:15px;color:#3D464B;padding:9px 13px;border-radius:7px">Pay Bill</a>
+        <a href="{{ PHONE_TEL }}" style="margin-left:6px;text-decoration:none;display:inline-flex;align-items:center;gap:7px;background:#fff;border:2px solid #14B4CE;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:17px;letter-spacing:.02em;padding:8px 14px;border-radius:8px">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0B7E93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          (812) 975-STOR
+        </a>
+        <div style="margin-left:2px;display:flex;flex-direction:column;align-items:stretch;gap:3px">
+          <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;font-size:17px;letter-spacing:.03em;text-transform:uppercase;padding:9px 17px;border-radius:8px;box-shadow:0 4px 14px rgba(20,180,206,.4)">Rent or Reserve Online</a>
+          <span style="font-family:'Barlow';font-weight:500;font-size:11px;color:#7b858a;text-align:center;line-height:1.2">Continues on uhaul.com</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HOME ============ -->
+  <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+  <main>
+
+    <!-- HERO : photo slideshow -->
+    <section style="position:relative;min-height:560px;display:flex;align-items:flex-end;background:#04323b;overflow:hidden">
+      <sc-for list="{{ heroImgs }}" as="img" hint-placeholder-count="0">
+      <img src="{{ img.src }}" alt="Lloyd Self Storage facility in Evansville, IN" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:{{ img.op }};transition:opacity 1.3s ease"></sc-for>
+      <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,40,47,.92) 0%,rgba(4,40,47,.72) 42%,rgba(4,40,47,.15) 100%)"></div>
+      <div style="position:relative;max-width:1200px;margin:0 auto;width:100%;padding:64px 22px 56px">
+        <div style="max-width:640px">
+          <div style="display:inline-flex;align-items:center;gap:8px;background:#FFD400;color:#1B2327;font-family:'Barlow Condensed';font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:6px">Evansville, IN • Off the Lloyd Expressway</div>
+          <h1 style="font-family:'Barlow Condensed';font-weight:800;font-size:56px;line-height:1.0;color:#fff;margin:16px 0 18px;text-transform:uppercase;text-wrap:balance">{{ h1 }}</h1>
+          <p style="font-family:'Barlow';font-weight:500;font-size:20px;line-height:1.5;color:#D7EEF3;max-width:540px;margin:16px 0 0">Brand-new climate-controlled &amp; drive-up units. Rent 100% online in minutes — get your gate code instantly. <strong style="color:#FFE45C">50% off your first 2 months.</strong></p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px">
+            <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;font-size:21px;letter-spacing:.03em;text-transform:uppercase;padding:15px 28px;border-radius:9px;box-shadow:0 10px 26px rgba(20,180,206,.5)">See Prices &amp; Reserve →</a>
+            <button onClick="{{ goSizes }}" style="cursor:pointer;background:rgba(255,255,255,.12);color:#fff;border:2px solid rgba(255,255,255,.6);font-family:'Barlow Condensed';font-weight:800;font-size:21px;letter-spacing:.02em;padding:13px 24px;border-radius:9px">View Sizes</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:9px;margin-top:22px;color:#fff;font-family:'Barlow';font-weight:600;font-size:15px">
+            <span style="display:inline-flex;gap:2px">{{ goldStars }}</span> Rated 5.0 on Google
+            <span style="opacity:.5">|</span> Climate units from <strong>$59/mo</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section style="background:#04323b">
+      <div style="max-width:1200px;margin:0 auto;padding:16px 22px;display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center;justify-content:center">
+        <div style="display:flex;align-items:center;gap:9px;color:#D7EEF3;font-family:'Barlow';font-weight:600;font-size:15px"><span style="display:inline-flex;gap:2px">{{ goldStars }}</span> 5.0 Google rating · 42 reviews</div>
+        <div style="color:#2c5b66">•</div>
+        <div style="color:#D7EEF3;font-family:'Barlow';font-weight:600;font-size:15px">Brand-new facility</div>
+        <div style="color:#2c5b66">•</div>
+        <div style="color:#D7EEF3;font-family:'Barlow';font-weight:600;font-size:15px">Climate controlled</div>
+        <div style="color:#2c5b66">•</div>
+        <div style="color:#D7EEF3;font-family:'Barlow';font-weight:600;font-size:15px">Rent 24/7 online</div>
+        <div style="color:#2c5b66">•</div>
+        <div style="color:#D7EEF3;font-family:'Barlow';font-weight:600;font-size:15px">Access hours 6am - 10pm, 7 days a week</div>
+        <div style="color:#2c5b66">•</div>
+        <div style="color:#D7EEF3;font-family:'Barlow';font-weight:600;font-size:15px">Gated with individual access codes</div><div style="color:#2c5b66">•</div><div style="color:#D7EEF3;font-family:'Barlow';font-weight:600;font-size:15px">Solar powered</div>
+      </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section style="background:#FFD400">
+      <div style="max-width:1200px;margin:0 auto;padding:14px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px;text-align:center">
+        <span style="font-family:'Barlow Condensed';font-weight:800;font-size:24px;letter-spacing:.02em;color:#1B2327;text-transform:uppercase">50% OFF your first 2 months</span>
+        <span style="font-family:'Barlow';font-weight:600;font-size:17px;color:#5a4d00">+ a FREE lock with every unit — limited units available</span>
+        <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="text-decoration:none;background:#1B2327;color:#fff;font-family:'Barlow Condensed';font-weight:800;font-size:16px;letter-spacing:.04em;text-transform:uppercase;padding:8px 18px;border-radius:7px">Claim Offer</a>
+        <span style="flex-basis:100%;font-family:'Barlow';font-weight:600;font-size:14px;color:#5a4d00;text-align:center">Discount is applied automatically in your final cart at checkout. A one-time $25 admin fee applies to all new rentals.</span>
+      </div>
+    </section>
+
+    <!-- SIZES & PRICES PREVIEW -->
+    <section style="max-width:1200px;margin:0 auto;padding:64px 22px 8px">
+      <div style="text-align:center;max-width:660px;margin:0 auto">
+        <div style="font-family:'Barlow Condensed';font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#14B4CE">Sizes &amp; Live Pricing</div>
+        <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:42px;line-height:1;color:#1B2327;margin:8px 0 0;text-transform:uppercase">Find the right unit, rent it online</h2>
+        <p style="font-family:'Barlow';font-size:18px;color:#5b6469;margin:12px 0 0">Real-time rates straight from our U-Haul reservation system. Every unit is month-to-month with no deposit.</p>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:10px;margin:34px 0 16px"><div style="width:9px;height:9px;border-radius:50%;background:#14B4CE"></div><h3 style="font-family:'Barlow Condensed';font-weight:800;font-size:24px;text-transform:uppercase;margin:0;color:#1B2327">Climate-Controlled Interior Units</h3></div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px">
+        <sc-for list="{{ climateUnits }}" as="u" hint-placeholder-count="5">
+        <div style="border:1.5px solid #E2E7E9;border-radius:13px;padding:18px 16px;background:#fff;display:flex;flex-direction:column">
+          <div style="font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#1B2327;line-height:1">{{ u.size }}</div>
+          <div style="font-family:'Barlow';font-size:13px;color:#7b858a;margin-top:2px;min-height:34px">{{ u.fits }}</div>
+          <div style="margin-top:14px"><div style="display:flex;align-items:baseline;gap:5px"><span style="font-family:'Barlow Condensed';font-weight:800;font-size:28px;color:#0B7E93">${{ u.sale }}</span><span style="font-family:'Barlow';font-size:13px;color:#7b858a">/mo</span><span style="font-family:'Barlow';font-size:15px;font-weight:600;color:#9aa3a7;text-decoration:line-through">${{ u.price }}</span></div><div style="font-family:'Barlow';font-size:11px;font-weight:700;color:#C8102E;text-transform:uppercase;letter-spacing:.03em;margin-top:2px">50% off first 2 months</div></div>
+          <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="margin-top:12px;text-decoration:none;text-align:center;background:#EAF8FB;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;padding:9px;border-radius:7px">Rent or Reserve</a>
+        </div>
+        </sc-for>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:10px;margin:30px 0 16px"><div style="width:9px;height:9px;border-radius:50%;background:#FFD400"></div><h3 style="font-family:'Barlow Condensed';font-weight:800;font-size:24px;text-transform:uppercase;margin:0;color:#1B2327">Drive-Up Units</h3></div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px">
+        <sc-for list="{{ driveUnits }}" as="u" hint-placeholder-count="1">
+        <div style="border:1.5px solid #E2E7E9;border-radius:13px;padding:18px 16px;background:#fff;display:flex;flex-direction:column">
+          <div style="font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#1B2327;line-height:1">{{ u.size }}</div>
+          <div style="font-family:'Barlow';font-size:13px;color:#7b858a;margin-top:2px;min-height:34px">{{ u.fits }}</div>
+          <div style="margin-top:14px"><div style="display:flex;align-items:baseline;gap:5px"><span style="font-family:'Barlow Condensed';font-weight:800;font-size:28px;color:#0B7E93">${{ u.sale }}</span><span style="font-family:'Barlow';font-size:13px;color:#7b858a">/mo</span><span style="font-family:'Barlow';font-size:15px;font-weight:600;color:#9aa3a7;text-decoration:line-through">${{ u.price }}</span></div><div style="font-family:'Barlow';font-size:11px;font-weight:700;color:#C8102E;text-transform:uppercase;letter-spacing:.03em;margin-top:2px">50% off first 2 months</div></div>
+          <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="margin-top:12px;text-decoration:none;text-align:center;background:#FFF7CC;color:#7a6800;font-family:'Barlow Condensed';font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;padding:9px;border-radius:7px">Rent or Reserve</a>
+        </div>
+        </sc-for>
+        <div style="grid-column:span 4;border:1.5px dashed #cfd6d9;border-radius:13px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#FAFCFC">
+          <div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:22px;color:#1B2327;text-transform:uppercase">Not sure what size you need?</div><div style="font-family:'Barlow';font-size:15px;color:#5b6469">Our visual size guide shows exactly what fits in each unit.</div></div>
+          <button onClick="{{ goSizes }}" style="white-space:nowrap;cursor:pointer;background:#14B4CE;color:#04323b;border:none;font-family:'Barlow Condensed';font-weight:800;font-size:16px;letter-spacing:.04em;text-transform:uppercase;padding:11px 20px;border-radius:8px">Open Size Guide →</button>
+        </div>
+      </div>
+      <p style="font-family:'Barlow';font-weight:500;font-size:15px;color:#5b6469;margin:20px 0 0;text-align:center">Prices shown are monthly rates. Your <strong style="color:#0B7E93">50% off first 2 months</strong> discount will be reflected in the final cart at checkout. A <strong style="color:#0B7E93">one-time $25 admin fee</strong> applies to all new rentals.</p>
+    </section>
+
+    <!-- FEATURES -->
+    <section style="max-width:1200px;margin:0 auto;padding:60px 22px">
+      <div style="text-align:center;max-width:640px;margin:0 auto 36px">
+        <div style="font-family:'Barlow Condensed';font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#14B4CE">Why Lloyd</div>
+        <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:42px;line-height:1;color:#1B2327;margin:8px 0 0;text-transform:uppercase">Evansville's newest, cleanest storage</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+        <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:24px"><div style="width:46px;height:46px;border-radius:11px;background:#EAF8FB;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B7E93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"></path></svg></div><h3 style="font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;margin:14px 0 6px;color:#1B2327">Climate Controlled</h3><p style="font-family:'Barlow';font-size:15px;line-height:1.5;color:#5b6469;margin:0">Interior units held at 55–85°F year-round with independent humidity control — protecting furniture, electronics &amp; keepsakes from heat, cold and moisture.</p></div>
+        <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:24px"><div style="width:46px;height:46px;border-radius:11px;background:#EAF8FB;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B7E93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><path d="M7 11V8a5 5 0 0 1 10 0v3"></path></svg></div><h3 style="font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;margin:14px 0 6px;color:#1B2327">Drive-Up Access</h3><p style="font-family:'Barlow';font-size:15px;line-height:1.5;color:#5b6469;margin:0">Spacious 10×20 garage-style units — pull your vehicle right up to the door to load and unload in seconds.</p></div>
+        <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:24px"><div style="width:46px;height:46px;border-radius:11px;background:#EAF8FB;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B7E93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"></rect><path d="M11 18h2"></path></svg></div><h3 style="font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;margin:14px 0 6px;color:#1B2327">Rent 100% Online or Over the Phone</h3><p style="font-family:'Barlow';font-size:15px;line-height:1.5;color:#5b6469;margin:0">Reserve and move in 24/7 from your phone. Skip the counter — get your unit number and gate code instantly.</p></div>
+        <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:24px"><div style="width:46px;height:46px;border-radius:11px;background:#EAF8FB;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B7E93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div><h3 style="font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;margin:14px 0 6px;color:#1B2327">6 AM – 10 PM Access</h3><p style="font-family:'Barlow';font-size:15px;line-height:1.5;color:#5b6469;margin:0">Reach your unit any day of the week during generous gate hours, with online rentals available around the clock.</p></div>
+        <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:24px"><div style="width:46px;height:46px;border-radius:11px;background:#EAF8FB;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B7E93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg></div><h3 style="font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;margin:14px 0 6px;color:#1B2327">Gated with HD Cameras</h3><p style="font-family:'Barlow';font-size:15px;line-height:1.5;color:#5b6469;margin:0">A fully fenced property with electronic keypad entry, individual access codes, 60+ HD cameras, and bright LED lighting.</p></div>
+        <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:24px"><div style="width:46px;height:46px;border-radius:11px;background:#EAF8FB;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B7E93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg></div><h3 style="font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;margin:14px 0 6px;color:#1B2327">Brand-New &amp; Solar</h3><p style="font-family:'Barlow';font-size:15px;line-height:1.5;color:#5b6469;margin:0">A spotless, recently-built facility — fully solar powered, with wide drive aisles and freshly paved, well-kept grounds.</p></div>
+      </div>
+    </section>
+
+    <!-- VIDEO TOUR -->
+    <section style="max-width:1200px;margin:0 auto;padding:60px 22px 8px">
+      <div style="text-align:center;max-width:660px;margin:0 auto 26px">
+        <div style="font-family:'Barlow Condensed';font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#14B4CE">Video Tour</div>
+        <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:42px;line-height:1;color:#1B2327;margin:8px 0 0;text-transform:uppercase">Take a virtual walk-through</h2>
+        <p style="font-family:'Barlow';font-size:18px;color:#5b6469;margin:12px 0 0">See the gated entry, climate-controlled hallways, and clean drive-up units before you reserve.</p>
+      </div>
+      <div style="max-width:960px;margin:0 auto;border-radius:16px;overflow:hidden;box-shadow:0 18px 50px rgba(4,50,59,.25);background:#04323b">
+        <div style="position:relative;width:100%;aspect-ratio:16/9">
+          <sc-if value="{{ videoOn }}" hint-placeholder-val="{{ false }}">
+            <iframe src="{{ YT_EMBED }}" title="The Lloyd Self Storage video tour" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="true" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+          </sc-if>
+          <sc-if value="{{ videoNotOn }}" hint-placeholder-val="{{ true }}">
+            <div onClick="{{ playVideo }}" style="position:absolute;inset:0;cursor:pointer">
+              <img src="{{ YT_THUMB }}" alt="Play The Lloyd Self Storage video tour" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+              <div style="position:absolute;inset:0;background:rgba(4,40,47,.28);display:flex;align-items:center;justify-content:center">
+                <div style="width:84px;height:84px;border-radius:50%;background:#14B4CE;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 26px rgba(4,50,59,.5)">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="#04323b" style="margin-left:5px"><path d="M5 3l16 9-16 9z"/></svg>
+                </div>
+              </div>
+              <div style="position:absolute;left:0;right:0;bottom:0;padding:34px 20px 16px;background:linear-gradient(transparent,rgba(4,40,47,.85));color:#fff;font-family:'Barlow Condensed';font-weight:800;font-size:20px;letter-spacing:.02em;text-transform:uppercase">▶ Watch the tour</div>
+            </div>
+          </sc-if>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:14px">
+        <a href="{{ YT_WATCH }}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-family:'Barlow';font-weight:600;font-size:15px;color:#0B7E93">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#0B7E93"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.3 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg>
+          Trouble viewing? Watch on YouTube →
+        </a>
+      </div>
+    </section>
+    <section style="background:#F4F7F8">
+      <div style="max-width:1200px;margin:0 auto;padding:56px 22px">
+        <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px">
+          <div><div style="font-family:'Barlow Condensed';font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#14B4CE">Take a Look</div><h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:42px;line-height:1;color:#1B2327;margin:6px 0 0;text-transform:uppercase">Inside the facility</h2></div>
+          <button onClick="{{ goPhotos }}" style="cursor:pointer;background:#fff;border:2px solid #14B4CE;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:16px;letter-spacing:.04em;text-transform:uppercase;padding:10px 18px;border-radius:8px">See All Photos →</button>
+        </div>
+        <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-auto-rows:200px;gap:12px">
+          <div onClick="{{ openP0 }}" style="grid-row:span 2;cursor:pointer;border-radius:13px;overflow:hidden;position:relative"><img src="images/wall-sign.jpg" alt="The Lloyd Self Storage branded wall sign" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+          <div onClick="{{ openP1 }}" style="cursor:pointer;border-radius:13px;overflow:hidden"><img src="images/drone-4.jpg" alt="Aerial view of the facility" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+          <div onClick="{{ openP3 }}" style="cursor:pointer;border-radius:13px;overflow:hidden"><img src="images/exterior-door.jpg" alt="Bright teal drive-up door" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+          <div onClick="{{ openP2 }}" style="cursor:pointer;border-radius:13px;overflow:hidden"><img src="images/gate-entrance.jpg" alt="Secure gated entrance" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+          <div onClick="{{ openP4 }}" style="cursor:pointer;border-radius:13px;overflow:hidden"><img src="images/now-open.jpg" alt="Now open on the Lloyd Expressway" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section style="max-width:1200px;margin:0 auto;padding:60px 22px">
+      <div style="text-align:center;margin-bottom:34px">
+        <div style="display:inline-flex;gap:3px;justify-content:center">{{ goldStarsLg }}</div>
+        <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:42px;line-height:1;color:#1B2327;margin:10px 0 0;text-transform:uppercase">Rated 5.0 on Google — 42 reviews</h2>
+        <p style="font-family:'Barlow';font-size:17px;color:#5b6469;margin:8px 0 0">Here's what neighbors are saying about The Lloyd. <a href="{{ GOOGLE }}" target="_blank" rel="noopener" style="color:#0B7E93;font-weight:700;text-decoration:none">Read all reviews on Google →</a></p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+        <sc-for list="{{ reviews }}" as="r" hint-placeholder-count="4">
+        <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:22px;display:flex;flex-direction:column;background:#fff">
+          <div style="display:inline-flex;gap:2px;margin-bottom:10px">{{ goldStars }}</div>
+          <p style="font-family:'Barlow';font-size:15.5px;line-height:1.55;color:#363f44;margin:0;flex:1">“{{ r.text }}”</p>
+          <div style="font-family:'Barlow Condensed';font-weight:700;font-size:16px;letter-spacing:.02em;color:#0B7E93;margin-top:14px">{{ r.name }}</div>
+        </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- LOCATION PREVIEW -->
+    <section style="background:#04323b">
+      <div style="max-width:1200px;margin:0 auto;padding:58px 22px;display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:center">
+        <div>
+          <div style="font-family:'Barlow Condensed';font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#3FD0E6">Find Us</div>
+          <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:42px;line-height:1;color:#fff;margin:8px 0 0;text-transform:uppercase">Right off the Lloyd Expressway</h2>
+          <p style="font-family:'Barlow';font-size:18px;line-height:1.5;color:#CFEAF0;margin:14px 0 0">We're at the corner of <strong style="color:#fff">W Division St &amp; Baker Ave</strong>, just one turn off the Lloyd Expressway — minutes from downtown Evansville and Henderson, KY.</p>
+          <div style="margin-top:20px;font-family:'Barlow';font-size:18px;color:#fff;font-weight:600">The Lloyd Self Storage<br><span style="font-weight:400;color:#CFEAF0">111 W Division St, Evansville, IN 47710</span></div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
+            <a href="{{ MAPS }}" target="_blank" rel="noopener" style="text-decoration:none;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;font-size:18px;letter-spacing:.03em;text-transform:uppercase;padding:12px 22px;border-radius:8px">Get Directions</a>
+            <button onClick="{{ goDir }}" style="cursor:pointer;background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.5);font-family:'Barlow Condensed';font-weight:800;font-size:18px;padding:10px 20px;border-radius:8px">Map &amp; Directions</button>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div onClick="{{ goDir }}" style="cursor:pointer;border:5px solid #fff;border-radius:14px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.4)">
+            <img src="images/drone-map.jpg" alt="Aerial map of The Lloyd Self Storage location" style="width:100%;display:block">
+          </div>
+          <div style="border:5px solid #fff;border-radius:14px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.4);line-height:0">
+            <iframe title="Google Map to The Lloyd Self Storage" src="https://www.google.com/maps?q=111+W+Division+St+Evansville+IN+47710&amp;output=embed" style="width:100%;height:240px;border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIG CTA -->
+    <section style="background:#14B4CE">
+      <div style="max-width:1000px;margin:0 auto;padding:54px 22px;text-align:center">
+        <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:48px;line-height:.98;color:#04323b;margin:0;text-transform:uppercase;text-wrap:balance">Move in today — 100% online</h2>
+        <p style="font-family:'Barlow';font-size:19px;color:#04353f;margin:12px 0 0">Pick your size, claim 50% off two months, and get your gate code in minutes.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin-top:24px">
+          <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="text-decoration:none;background:#FFD400;color:#1B2327;font-family:'Barlow Condensed';font-weight:800;font-size:22px;letter-spacing:.03em;text-transform:uppercase;padding:15px 30px;border-radius:9px;box-shadow:0 10px 26px rgba(4,50,59,.25)">See Prices &amp; Reserve →</a>
+          <a href="{{ PHONE_TEL }}" style="text-decoration:none;background:#04323b;color:#fff;font-family:'Barlow Condensed';font-weight:800;font-size:22px;letter-spacing:.02em;padding:15px 28px;border-radius:9px">Call (812) 975-STOR</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  </sc-if>
+
+  <!-- ============ SIZE GUIDE ============ -->
+  <sc-if value="{{ isSizes }}">
+  <main style="max-width:1100px;margin:0 auto;padding:46px 22px 70px;animation:fadeUp .4s ease">
+    <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;color:#0B7E93;font-family:'Barlow';font-weight:600;font-size:15px;padding:0;margin-bottom:14px">← Back to home</button>
+    <h1 style="font-family:'Barlow Condensed';font-weight:800;font-size:48px;line-height:1;color:#1B2327;margin:0;text-transform:uppercase">Storage unit size guide</h1>
+    <p style="font-family:'Barlow';font-size:18px;color:#5b6469;margin:12px 0 0;max-width:680px">Compare every size we offer with what typically fits inside, plus live pricing from our reservation system. Bars are drawn to scale.</p>
+
+    <div style="margin-top:30px;display:flex;flex-direction:column;gap:14px">
+      <!-- 5x5 -->
+      <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:200px 1fr 130px;gap:22px;align-items:center">
+        <div style="display:flex;flex-direction:column;gap:9px;align-items:flex-start"><img src="images/size-5x5.png" alt="What fits in a 5×5 storage unit" style="width:100%;height:auto;display:block"><div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#1B2327;line-height:1">5 × 5</div><div style="font-family:'Barlow';font-size:13px;color:#7b858a">25 sq ft • Climate</div></div></div>
+        <div><div style="height:30px;display:flex;gap:6px;align-items:flex-end"><div style="width:60px;height:30px;background:#14B4CE;border-radius:4px"></div></div><p style="font-family:'Barlow';font-size:15px;color:#5b6469;margin:10px 0 0">Holds a large closet of boxes, seasonal décor, or a small dresser and chairs. Great for apartment overflow.</p><a href="https://www.youtube.com/watch?v=RXPPkhdMm0M" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;margin-top:12px;text-decoration:none;font-family:'Barlow';font-weight:700;font-size:14px;color:#0B7E93"><svg width="18" height="18" viewBox="0 0 24 24" fill="#C8102E"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.3 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg>Watch the 5×5 walk-through</a></div>
+        <div style="text-align:right"><div style="font-family:'Barlow Condensed';font-weight:800;font-size:26px;color:#0B7E93">$29.50<span style="font-size:14px;color:#7b858a">/mo</span></div><div style="font-family:'Barlow';font-size:12.5px;color:#9aa3a7;margin-top:1px"><span style="text-decoration:line-through">$59</span> · <span style="color:#C8102E;font-weight:700">50% off 2 mo</span></div><a href="{{ UHAUL }}" target="_blank" rel="noopener" style="margin-top:8px;display:inline-block;text-decoration:none;background:#EAF8FB;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding:8px 16px;border-radius:7px">Reserve</a></div>
+      </div>
+      <!-- 5x10 -->
+      <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:200px 1fr 130px;gap:22px;align-items:center">
+        <div style="display:flex;flex-direction:column;gap:9px;align-items:flex-start"><img src="images/size-5x10.png" alt="What fits in a 5×10 storage unit" style="width:100%;height:auto;display:block"><div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#1B2327;line-height:1">5 × 10</div><div style="font-family:'Barlow';font-size:13px;color:#7b858a">50 sq ft • Climate</div></div></div>
+        <div><div style="height:30px;display:flex;gap:6px;align-items:flex-end"><div style="width:120px;height:30px;background:#14B4CE;border-radius:4px"></div></div><p style="font-family:'Barlow';font-size:15px;color:#5b6469;margin:10px 0 0">Fits the contents of a studio or one-bedroom apartment — mattress set, sofa, boxes and a few appliances.</p><a href="https://www.youtube.com/watch?v=gmjDJ_A14cE" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;margin-top:12px;text-decoration:none;font-family:'Barlow';font-weight:700;font-size:14px;color:#0B7E93"><svg width="18" height="18" viewBox="0 0 24 24" fill="#C8102E"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.3 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg>Watch the 5×10 walk-through</a></div>
+        <div style="text-align:right"><div style="font-family:'Barlow Condensed';font-weight:800;font-size:26px;color:#0B7E93">$39.50<span style="font-size:14px;color:#7b858a">/mo</span></div><div style="font-family:'Barlow';font-size:12.5px;color:#9aa3a7;margin-top:1px"><span style="text-decoration:line-through">$79</span> · <span style="color:#C8102E;font-weight:700">50% off 2 mo</span></div><a href="{{ UHAUL }}" target="_blank" rel="noopener" style="margin-top:8px;display:inline-block;text-decoration:none;background:#EAF8FB;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding:8px 16px;border-radius:7px">Reserve</a></div>
+      </div>
+      <!-- 10x10 -->
+      <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:200px 1fr 130px;gap:22px;align-items:center">
+        <div style="display:flex;flex-direction:column;gap:9px;align-items:flex-start"><img src="images/size-10x10.png" alt="What fits in a 10×10 storage unit" style="width:100%;height:auto;display:block"><div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#1B2327;line-height:1">10 × 10</div><div style="font-family:'Barlow';font-size:13px;color:#7b858a">100 sq ft • Climate</div></div></div>
+        <div><div style="height:30px;display:flex;gap:6px;align-items:flex-end"><div style="width:200px;height:30px;background:#14B4CE;border-radius:4px"></div></div><p style="font-family:'Barlow';font-size:15px;color:#5b6469;margin:10px 0 0">Comfortably stores a two-to-three bedroom home — major furniture, appliances and many boxes.</p><a href="https://www.youtube.com/watch?v=OFSHWkF-O2w" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;margin-top:12px;text-decoration:none;font-family:'Barlow';font-weight:700;font-size:14px;color:#0B7E93"><svg width="18" height="18" viewBox="0 0 24 24" fill="#C8102E"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.3 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg>Watch the 10×10 walk-through</a></div>
+        <div style="text-align:right"><div style="font-family:'Barlow Condensed';font-weight:800;font-size:26px;color:#0B7E93">$59.50<span style="font-size:14px;color:#7b858a">/mo</span></div><div style="font-family:'Barlow';font-size:12.5px;color:#9aa3a7;margin-top:1px"><span style="text-decoration:line-through">$119</span> · <span style="color:#C8102E;font-weight:700">50% off 2 mo</span></div><a href="{{ UHAUL }}" target="_blank" rel="noopener" style="margin-top:8px;display:inline-block;text-decoration:none;background:#EAF8FB;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding:8px 16px;border-radius:7px">Reserve</a></div>
+      </div>
+      <!-- 10x15 -->
+      <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:200px 1fr 130px;gap:22px;align-items:center">
+        <div style="display:flex;flex-direction:column;gap:9px;align-items:flex-start"><img src="images/size-10x15.png" alt="What fits in a 10×15 storage unit" style="width:100%;height:auto;display:block"><div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#1B2327;line-height:1">10 × 15</div><div style="font-family:'Barlow';font-size:13px;color:#7b858a">150 sq ft • Climate</div></div></div>
+        <div><div style="height:30px;display:flex;gap:6px;align-items:flex-end"><div style="width:280px;height:30px;background:#14B4CE;border-radius:4px"></div></div><p style="font-family:'Barlow';font-size:15px;color:#5b6469;margin:10px 0 0">Holds a three-bedroom home with major appliances, or business inventory and equipment.</p><a href="https://www.youtube.com/watch?v=iLlVj_WQfdI" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;margin-top:12px;text-decoration:none;font-family:'Barlow';font-weight:700;font-size:14px;color:#0B7E93"><svg width="18" height="18" viewBox="0 0 24 24" fill="#C8102E"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.3 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg>Watch the 10×15 walk-through</a></div>
+        <div style="text-align:right"><div style="font-family:'Barlow Condensed';font-weight:800;font-size:26px;color:#0B7E93">$77<span style="font-size:14px;color:#7b858a">/mo</span></div><div style="font-family:'Barlow';font-size:12.5px;color:#9aa3a7;margin-top:1px"><span style="text-decoration:line-through">$154</span> · <span style="color:#C8102E;font-weight:700">50% off 2 mo</span></div><a href="{{ UHAUL }}" target="_blank" rel="noopener" style="margin-top:8px;display:inline-block;text-decoration:none;background:#EAF8FB;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding:8px 16px;border-radius:7px">Reserve</a></div>
+      </div>
+      <!-- 10x20 climate -->
+      <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:200px 1fr 130px;gap:22px;align-items:center">
+        <div style="display:flex;flex-direction:column;gap:9px;align-items:flex-start"><img src="images/size-10x20.png" alt="What fits in a 10×20 storage unit" style="width:100%;height:auto;display:block"><div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#1B2327;line-height:1">10 × 20</div><div style="font-family:'Barlow';font-size:13px;color:#7b858a">200 sq ft • Climate</div></div></div>
+        <div><div style="height:30px;display:flex;gap:6px;align-items:flex-end"><div style="width:360px;height:30px;background:#14B4CE;border-radius:4px"></div></div><p style="font-family:'Barlow';font-size:15px;color:#5b6469;margin:10px 0 0">Our largest climate unit — fits a four-plus bedroom home, vehicles, or full business storage.</p><a href="https://www.youtube.com/watch?v=ANvWrwF7CG4" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;margin-top:12px;text-decoration:none;font-family:'Barlow';font-weight:700;font-size:14px;color:#0B7E93"><svg width="18" height="18" viewBox="0 0 24 24" fill="#C8102E"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.3 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg>Watch the 10×20 walk-through</a></div>
+        <div style="text-align:right"><div style="font-family:'Barlow Condensed';font-weight:800;font-size:26px;color:#0B7E93">$89.50<span style="font-size:14px;color:#7b858a">/mo</span></div><div style="font-family:'Barlow';font-size:12.5px;color:#9aa3a7;margin-top:1px"><span style="text-decoration:line-through">$179</span> · <span style="color:#C8102E;font-weight:700">50% off 2 mo</span></div><a href="{{ UHAUL }}" target="_blank" rel="noopener" style="margin-top:8px;display:inline-block;text-decoration:none;background:#EAF8FB;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding:8px 16px;border-radius:7px">Reserve</a></div>
+      </div>
+      <!-- 10x20 drive up -->
+      <div style="border:1.5px solid #FFE680;border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:200px 1fr 130px;gap:22px;align-items:center;background:#FFFDF2">
+        <div style="display:flex;flex-direction:column;gap:9px;align-items:flex-start"><img src="images/size-10x20.png" alt="What fits in a 10×20 drive-up storage unit" style="width:100%;height:auto;display:block"><div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#1B2327;line-height:1">10 × 20</div><div style="font-family:'Barlow';font-size:13px;color:#9a7d00">200 sq ft • Drive-Up</div></div></div>
+        <div><div style="height:30px;display:flex;gap:6px;align-items:flex-end"><div style="width:360px;height:30px;background:#FFD400;border-radius:4px"></div></div><p style="font-family:'Barlow';font-size:15px;color:#5b6469;margin:10px 0 0">Garage-style drive-up access — pull a vehicle right to the door. Ideal for a large home move, a car, or business stock.</p><a href="https://www.youtube.com/watch?v=ANvWrwF7CG4" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;margin-top:12px;text-decoration:none;font-family:'Barlow';font-weight:700;font-size:14px;color:#0B7E93"><svg width="18" height="18" viewBox="0 0 24 24" fill="#C8102E"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.3 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg>Watch the 10×20 walk-through</a></div>
+        <div style="text-align:right"><div style="font-family:'Barlow Condensed';font-weight:800;font-size:26px;color:#0B7E93">$74.50<span style="font-size:14px;color:#7b858a">/mo</span></div><div style="font-family:'Barlow';font-size:12.5px;color:#9aa3a7;margin-top:1px"><span style="text-decoration:line-through">$149</span> · <span style="color:#C8102E;font-weight:700">50% off 2 mo</span></div><a href="{{ UHAUL }}" target="_blank" rel="noopener" style="margin-top:8px;display:inline-block;text-decoration:none;background:#FFF7CC;color:#7a6800;font-family:'Barlow Condensed';font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding:8px 16px;border-radius:7px">Reserve</a></div>
+      </div>
+    </div>
+
+    <div style="margin-top:26px;background:#EAF8FB;border-radius:14px;padding:24px 26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+      <div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:24px;color:#04323b;text-transform:uppercase">Ready to lock in your unit?</div><div style="font-family:'Barlow';font-size:15px;color:#3D5b62">Reserve online and save 50% on your first two months — free lock included.</div></div>
+      <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="text-decoration:none;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;font-size:18px;letter-spacing:.03em;text-transform:uppercase;padding:13px 24px;border-radius:8px">Reserve on U-Haul →</a>
+    </div>
+    <p style="font-family:'Barlow';font-weight:500;font-size:15px;color:#5b6469;margin:16px 0 0">Prices shown are monthly rates. The <strong style="color:#0B7E93">50% off first 2 months</strong> discount will be reflected in the final cart at checkout. A <strong style="color:#0B7E93">one-time $25 admin fee</strong> applies to all new rentals.</p>
+  </main>
+  </sc-if>
+
+  <!-- ============ DIRECTIONS ============ -->
+  <sc-if value="{{ isDir }}">
+  <main style="max-width:1100px;margin:0 auto;padding:46px 22px 70px;animation:fadeUp .4s ease">
+    <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;color:#0B7E93;font-family:'Barlow';font-weight:600;font-size:15px;padding:0;margin-bottom:14px">← Back to home</button>
+    <h1 style="font-family:'Barlow Condensed';font-weight:800;font-size:48px;line-height:1;color:#1B2327;margin:0;text-transform:uppercase">Directions &amp; location</h1>
+    <p style="font-family:'Barlow';font-size:18px;color:#5b6469;margin:12px 0 0">111 W Division St, Evansville, IN 47710 — at the corner of W Division St &amp; Baker Ave, just off the Lloyd Expressway.</p>
+
+    <div style="border-radius:14px;overflow:hidden;border:1.5px solid #E2E7E9;margin-top:26px;line-height:0">
+      <iframe title="Google Map to The Lloyd Self Storage" src="https://www.google.com/maps?q=111+W+Division+St+Evansville+IN+47710&amp;output=embed" style="width:100%;height:380px;border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px">
+      <div style="border-radius:14px;overflow:hidden;border:1.5px solid #E2E7E9"><img src="images/drone-map.jpg" alt="Aerial directions map" style="width:100%;display:block"></div>
+      <div style="border-radius:14px;overflow:hidden;border:1.5px solid #E2E7E9"><img src="images/drone-map-2.jpg" alt="Aerial overview with cross streets" style="width:100%;display:block"></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:22px">
+      <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:24px">
+        <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:24px;text-transform:uppercase;color:#1B2327;margin:0 0 14px">Driving directions</h2>
+        <div style="display:flex;gap:13px;margin-bottom:14px"><div style="flex-shrink:0;width:28px;height:28px;border-radius:50%;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;display:flex;align-items:center;justify-content:center">1</div><p style="font-family:'Barlow';font-size:15.5px;line-height:1.5;color:#363f44;margin:2px 0 0">From the <strong>Lloyd Expressway (US-41/SR-62)</strong>, take the <strong>Garfield Ave / W Division St</strong> exit.</p></div>
+        <div style="display:flex;gap:13px;margin-bottom:14px"><div style="flex-shrink:0;width:28px;height:28px;border-radius:50%;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;display:flex;align-items:center;justify-content:center">2</div><p style="font-family:'Barlow';font-size:15.5px;line-height:1.5;color:#363f44;margin:2px 0 0">Head onto <strong>W Division St</strong> toward Baker Ave. Watch for the tall billboard and our teal Lloyd Self Storage sign.</p></div>
+        <div style="display:flex;gap:13px"><div style="flex-shrink:0;width:28px;height:28px;border-radius:50%;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;display:flex;align-items:center;justify-content:center">3</div><p style="font-family:'Barlow';font-size:15.5px;line-height:1.5;color:#363f44;margin:2px 0 0">Turn in at <strong>111 W Division St</strong> (corner of W Division &amp; Baker). Pull up to the gate and enter your access code.</p></div>
+      </div>
+      <div style="border:1.5px solid #E2E7E9;border-radius:14px;padding:24px;display:flex;flex-direction:column">
+        <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:24px;text-transform:uppercase;color:#1B2327;margin:0 0 14px">At a glance</h2>
+        <div style="font-family:'Barlow';font-size:15.5px;color:#363f44;line-height:1.9">
+          <div><strong>Address</strong><br>111 W Division St<br>Evansville, IN 47710</div>
+          <div style="margin-top:12px"><strong>Gate access</strong><br>6 AM – 10 PM daily</div>
+          <div style="margin-top:12px"><strong>Rentals</strong><br>Online 24/7</div>
+        </div>
+        <a href="{{ MAPS }}" target="_blank" rel="noopener" style="margin-top: auto; text-decoration: none; text-align: center; background: #14B4CE; color: #04323b; font-family: 'Barlow Condensed'; font-weight: 800; font-size: 18px; letter-spacing: .03em; text-transform: uppercase; padding: 13px; border-radius: 8px; display: none">Open in Google Maps →</a>
+      </div>
+    </div>
+  </main>
+  </sc-if>
+
+  <!-- ============ PHOTOS ============ -->
+  <sc-if value="{{ isPhotos }}">
+  <main style="max-width:1200px;margin:0 auto;padding:46px 22px 70px;animation:fadeUp .4s ease">
+    <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;color:#0B7E93;font-family:'Barlow';font-weight:600;font-size:15px;padding:0;margin-bottom:14px">← Back to home</button>
+    <h1 style="font-family:'Barlow Condensed';font-weight:800;font-size:48px;line-height:1;color:#1B2327;margin:0;text-transform:uppercase">Photo gallery</h1>
+    <p style="font-family:'Barlow';font-size:18px;color:#5b6469;margin:12px 0 24px">A look at our brand-new Evansville facility. Click any photo to enlarge.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px">
+      <sc-for list="{{ photos }}" as="p" hint-placeholder-count="0">
+      <div onClick="{{ p.open }}" style="cursor:pointer;border-radius:13px;overflow:hidden;border:1.5px solid #E2E7E9;position:relative">
+        <img src="{{ p.src }}" alt="{{ p.cap }}" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block">
+        <div style="position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;background:linear-gradient(transparent,rgba(4,40,47,.82));color:#fff;font-family:'Barlow';font-weight:600;font-size:14px">{{ p.cap }}</div>
+      </div>
+      </sc-for>
+    </div>
+  </main>
+  </sc-if>
+
+  <!-- ============ UNIT MAP ============ -->
+  <sc-if value="{{ isUnitMap }}">
+  <main style="max-width:1200px;margin:0 auto;padding:46px 22px 70px;animation:fadeUp .4s ease">
+    <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;color:#0B7E93;font-family:'Barlow';font-weight:600;font-size:15px;padding:0;margin-bottom:14px">← Back to home</button>
+    <h1 style="font-family:'Barlow Condensed';font-weight:800;font-size:48px;line-height:1;color:#1B2327;margin:0;text-transform:uppercase">Unit map</h1>
+    <p style="font-family:'Barlow';font-size:18px;color:#5b6469;margin:12px 0 26px;max-width:760px">Building A (along Garfield Ave) and Building B (along Baker Ave), with both access gates off W Division St &amp; the Lloyd Expressway. Find your unit number and the nearest keypad door before you arrive.</p>
+    <div style="border:1.5px solid #E2E7E9;border-radius:16px;padding:20px;background:#fff">
+      <a href="images/unit-map.jpg" target="_blank" rel="noopener" style="display:block;line-height:0;border-radius:10px;overflow:hidden">
+        <img src="images/unit-map.jpg" alt="The Lloyd Self Storage unit map — Building A and Building B with gates and access doors" style="width:100%;display:block">
+      </a>
+      <div style="text-align:center;font-family:'Barlow';font-size:13.5px;color:#7b858a;margin-top:10px">Tap the map to open it full size in a new tab.</div>
+    </div>
+    <div style="margin-top:18px;background:#EAF8FB;border-radius:14px;padding:24px 26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+      <div><div style="font-family:'Barlow Condensed';font-weight:800;font-size:24px;color:#04323b;text-transform:uppercase">Found your size?</div><div style="font-family:'Barlow';font-size:15px;color:#3D5b62">Reserve online and save 50% on your first two months — free lock included.</div></div>
+      <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="text-decoration:none;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;font-size:18px;letter-spacing:.03em;text-transform:uppercase;padding:13px 24px;border-radius:8px">See Prices &amp; Reserve →</a>
+    </div>
+  </main>
+  </sc-if>
+
+  <!-- ============ SITE MAP / FACILITY LAYOUT ============ -->
+  <sc-if value="{{ isMap }}">
+  <main style="max-width:1100px;margin:0 auto;padding:46px 22px 70px;animation:fadeUp .4s ease">
+    <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;color:#0B7E93;font-family:'Barlow';font-weight:600;font-size:15px;padding:0;margin-bottom:14px">← Back to home</button>
+    <h1 style="font-family:'Barlow Condensed';font-weight:800;font-size:48px;line-height:1;color:#1B2327;margin:0;text-transform:uppercase">Facility site map</h1>
+    <p style="font-family:'Barlow';font-size:18px;color:#5b6469;margin:12px 0 26px">How the property is laid out — gated entry, climate-controlled interior buildings, and drive-up units.</p>
+
+    <div style="border:1.5px solid #E2E7E9;border-radius:16px;padding:20px;background:#fff">
+      <a href="images/unit-map.jpg" target="_blank" rel="noopener" style="display:block;line-height:0;border-radius:10px;overflow:hidden">
+        <img src="images/unit-map.jpg" alt="The Lloyd Self Storage unit map — Building A and Building B with gates and access doors" style="width:100%;display:block">
+      </a>
+      <div style="text-align:center;font-family:'Barlow';font-size:13.5px;color:#7b858a;margin-top:10px">Tap the map to open it full size in a new tab.</div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px">
+      <div style="border:1.5px solid #E2E7E9;border-radius:12px;padding:16px"><div style="display:flex;align-items:center;gap:8px"><div style="width:16px;height:16px;border-radius:4px;background:#fff;border:1.5px solid #1B2327"></div><span style="font-family:'Barlow Condensed';font-weight:800;font-size:16px;text-transform:uppercase;color:#1B2327">Building A</span></div><div style="font-family:'Barlow';font-size:14px;color:#5b6469;margin-top:6px">Climate-controlled interior units along Garfield Ave — sizes A100–A807.</div></div>
+      <div style="border:1.5px solid #E2E7E9;border-radius:12px;padding:16px"><div style="display:flex;align-items:center;gap:8px"><div style="width:16px;height:16px;border-radius:4px;background:#fff;border:1.5px solid #1B2327"></div><span style="font-family:'Barlow Condensed';font-weight:800;font-size:16px;text-transform:uppercase;color:#1B2327">Building B</span></div><div style="font-family:'Barlow';font-size:14px;color:#5b6469;margin-top:6px">Climate-controlled interior units along Baker Ave — sizes B100–B807.</div></div>
+      <div style="border:1.5px solid #E2E7E9;border-radius:12px;padding:16px"><div style="display:flex;align-items:center;gap:8px"><div style="width:16px;height:16px;border-radius:4px;background:#FFD400;border:1.5px solid #d9b400"></div><span style="font-family:'Barlow Condensed';font-weight:800;font-size:16px;text-transform:uppercase;color:#1B2327">Access Doors</span></div><div style="font-family:'Barlow';font-size:14px;color:#5b6469;margin-top:6px">Keypad entry doors A1–A3, B1–B3 (AM/BM) lead into the heated interior aisles.</div></div>
+      <div style="border:1.5px solid #E2E7E9;border-radius:12px;padding:16px"><div style="display:flex;align-items:center;gap:8px"><div style="width:16px;height:16px;border-radius:4px;background:#14B4CE"></div><span style="font-family:'Barlow Condensed';font-weight:800;font-size:16px;text-transform:uppercase;color:#1B2327">Gates</span></div><div style="font-family:'Barlow';font-size:14px;color:#5b6469;margin-top:6px">Separate entry &amp; exit gates off W Division St / Lloyd Expressway, video monitored.</div></div>
+    </div>
+  </main>
+  </sc-if>
+
+  <!-- ============ FAQ ============ -->
+  <sc-if value="{{ isFaq }}">
+  <main style="max-width:860px;margin:0 auto;padding:46px 22px 70px;animation:fadeUp .4s ease">
+    <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;color:#0B7E93;font-family:'Barlow';font-weight:600;font-size:15px;padding:0;margin-bottom:14px">← Back to home</button>
+    <h1 style="font-family:'Barlow Condensed';font-weight:800;font-size:48px;line-height:1;color:#1B2327;margin:0;text-transform:uppercase">Frequently asked questions</h1>
+    <p style="font-family:'Barlow';font-size:18px;color:#5b6469;margin:12px 0 26px">Everything you need to know about renting at The Lloyd.</p>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="8">
+      <div style="border:1.5px solid #E2E7E9;border-radius:13px;padding:20px 24px">
+        <h2 style="font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;color:#1B2327;margin:0 0 6px">{{ f.q }}</h2>
+        <p style="font-family:'Barlow';font-size:16px;line-height:1.6;color:#444d52;margin:0">{{ f.a }}</p>
+      </div>
+      </sc-for>
+    </div>
+    <div style="margin-top:24px;background:#EAF8FB;border-radius:14px;padding:24px 26px;text-align:center">
+      <div style="font-family:'Barlow Condensed';font-weight:800;font-size:24px;color:#04323b;text-transform:uppercase">Still have a question?</div>
+      <p style="font-family:'Barlow';font-size:15.5px;color:#3D5b62;margin:6px 0 16px">Email <strong>support@lloydstorage.com</strong> or call <strong>(812) 975-7867</strong> — we're happy to help.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a href="{{ PHONE_TEL }}" style="text-decoration:none;background:#14B4CE;color:#04323b;font-family:'Barlow Condensed';font-weight:800;font-size:17px;text-transform:uppercase;letter-spacing:.03em;padding:12px 22px;border-radius:8px">Call (812) 975-STOR</a>
+        <a href="{{ EMAIL }}" style="text-decoration:none;background:#fff;border:2px solid #14B4CE;color:#0B7E93;font-family:'Barlow Condensed';font-weight:800;font-size:17px;text-transform:uppercase;letter-spacing:.03em;padding:10px 20px;border-radius:8px">Email Us</a>
+      </div>
+    </div>
+  </main>
+  </sc-if>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="background:#1B2327;color:#cdd4d7">
+    <div style="max-width:1200px;margin:0 auto;padding:48px 22px 30px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:30px">
+      <div>
+        <div style="display:inline-block;background:#14B4CE;border-radius:9px;overflow:hidden;border:2px solid #0B7E93">
+          <div style="padding:6px 12px 5px;display:flex;flex-direction:column;line-height:.82"><span style="font-family:'Barlow Condensed';font-weight:800;font-size:23px;letter-spacing:.04em;color:#fff;text-shadow:0 1px 0 rgba(4,50,59,.35)">LLOYD</span><span style="font-family:'Barlow Condensed';font-weight:700;font-size:12px;letter-spacing:.06em;color:#fff;text-shadow:0 1px 0 rgba(4,50,59,.35)">SELF STORAGE</span></div>
+          <div style="background:#FFD400;height:5px"></div>
+        </div>
+        <p style="font-family:'Barlow';font-size:15px;line-height:1.55;margin:16px 0 0;max-width:280px">Brand-new climate-controlled &amp; drive-up self storage in Evansville, IN — rentable 100% online, any time.</p>
+        <div style="display:flex;gap:10px;margin-top:16px">
+          <a href="{{ FB }}" target="_blank" rel="noopener" style="text-decoration:none;width:38px;height:38px;border-radius:9px;background:#2b343a;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="#cdd4d7"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"></path></svg></a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family:'Barlow Condensed';font-weight:800;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#fff;margin-bottom:12px">Explore</div>
+        <div style="display:flex;flex-direction:column;gap:9px">
+          <button onClick="{{ goSizes }}" style="text-align:left;background:none;border:none;cursor:pointer;color:#cdd4d7;font-family:'Barlow';font-size:15px;padding:0">Sizes &amp; Prices</button>
+          <button onClick="{{ goPhotos }}" style="text-align:left;background:none;border:none;cursor:pointer;color:#cdd4d7;font-family:'Barlow';font-size:15px;padding:0">Photo Gallery</button>
+          <button onClick="{{ goDir }}" style="text-align:left;background:none;border:none;cursor:pointer;color:#cdd4d7;font-family:'Barlow';font-size:15px;padding:0">Directions</button>
+          <button onClick="{{ goUnitMap }}" style="text-align:left;background:none;border:none;cursor:pointer;color:#cdd4d7;font-family:'Barlow';font-size:15px;padding:0">Unit Map</button>
+          <button onClick="{{ goMap }}" style="text-align:left;background:none;border:none;cursor:pointer;color:#cdd4d7;font-family:'Barlow';font-size:15px;padding:0">Facility Site Map</button>
+          <button onClick="{{ goFaq }}" style="text-align:left;background:none;border:none;cursor:pointer;color:#cdd4d7;font-family:'Barlow';font-size:15px;padding:0">FAQ</button>
+        </div>
+      </div>
+      <div>
+        <div style="font-family:'Barlow Condensed';font-weight:800;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#fff;margin-bottom:12px">Rent &amp; Pay</div>
+        <div style="display:flex;flex-direction:column;gap:9px">
+          <a href="{{ UHAUL }}" target="_blank" rel="noopener" style="text-decoration:none;color:#cdd4d7;font-family:'Barlow';font-size:15px">See Prices &amp; Reserve</a>
+          <a href="{{ PAY }}" target="_blank" rel="noopener" style="text-decoration:none;color:#cdd4d7;font-family:'Barlow';font-size:15px">Pay My Bill</a>
+          <a href="https://www.uhaul.com/Truck-Rentals/" target="_blank" rel="noopener" style="text-decoration:none;color:#cdd4d7;font-family:'Barlow';font-size:15px">Rent a U-Haul Truck</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family:'Barlow Condensed';font-weight:800;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#fff;margin-bottom:12px">Contact</div>
+        <div style="font-family:'Barlow';font-size:15px;line-height:1.7">
+          111 W Division St<br>Evansville, IN 47710<br>
+          <a href="{{ PHONE_TEL }}" style="color:#3FD0E6;text-decoration:none;font-weight:600">(812) 975-STOR</a><br>
+          <a href="{{ EMAIL }}" style="color:#3FD0E6;text-decoration:none">support@lloydstorage.com</a><br>
+          <span style="color:#8b949a">Gate: 6 AM–10 PM • Rent online 24/7</span>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid #2b343a"><div style="max-width:1200px;margin:0 auto;padding:16px 22px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-family:'Barlow';font-size:13px;color:#7e878c"><span>© 2026 The Lloyd Self Storage. Independently owned U-Haul® storage affiliate.</span><span>LloydStorage.com</span></div></div>
+  </footer>
+
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<sc-if value="{{ lbOpen }}">
+<div onClick="{{ lbClose }}" style="position:fixed;inset:0;z-index:90;background:rgba(4,18,22,.92);display:flex;align-items:center;justify-content:center;padding:30px;animation:lbIn .2s ease">
+  <button onClick="{{ lbClose }}" style="position:absolute;top:18px;right:22px;background:rgba(255,255,255,.14);border:none;color:#fff;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:22px">✕</button>
+  <button onClick="{{ lbPrev }}" style="position:absolute;left:18px;background:rgba(255,255,255,.14);border:none;color:#fff;width:48px;height:48px;border-radius:50%;cursor:pointer;font-size:24px">‹</button>
+  <div style="max-width:1100px;width:100%;text-align:center">
+    <img src="{{ lbSrc }}" alt="{{ lbCap }}" style="max-width:100%;max-height:78vh;border-radius:12px;display:inline-block">
+    <div style="font-family:'Barlow';font-weight:600;font-size:16px;color:#fff;margin-top:14px">{{ lbCap }}</div>
+  </div>
+  <button onClick="{{ lbNext }}" style="position:absolute;right:18px;background:rgba(255,255,255,.14);border:none;color:#fff;width:48px;height:48px;border-radius:50%;cursor:pointer;font-size:24px">›</button>
+</div>
+</sc-if>
+
+<!-- ============ PREVIEW CONTROL BAR (owner demo only — hidden on live domains) ============ -->
+<sc-if value="{{ showDemo }}" hint-placeholder-val="{{ false }}">
+<div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#0d1417;border-top:2px solid #14B4CE;padding:7px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;justify-content:center">
+  <span style="font-family:'Barlow Condensed';font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#FFD400">Demo controls</span>
+  <span style="font-family:'Barlow';font-size:12.5px;color:#8b949a">Landing page for:</span>
+  <select onChange="{{ onDomainChange }}" value="{{ domainId }}" style="font-family:'Barlow';font-size:13px;font-weight:600;background:#1b262b;color:#fff;border:1px solid #2f3d44;border-radius:6px;padding:5px 8px;cursor:pointer">
+    <sc-for list="{{ domains }}" as="d" hint-placeholder-count="6"><option value="{{ d.id }}">{{ d.id }}</option></sc-for>
+  </select>
+  <span style="font-family:'Barlow';font-size:12px;color:#5b6470;margin-left:4px">Headline auto-swaps per domain for SEO</span>
+</div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { screen: 'home', domain: 'LloydStorage.com', lb: null, slide: 0 };
+
+  constructor(props){
+    super(props);
+    this.UHAUL = 'https://www.uhaul.com/Locations/Self-Storage-near-Evansville-IN-47710/040239/';
+    this.PAY = 'https://storageaffiliatepayments.com/login?locationId=3bf6655c-94b3-486f-9d92-89e43e80d235';
+    this.GOOGLE = 'https://www.google.com/search?q=lloyd+self+storage+evansville#lrd=0x8871d5ad63d09b27:0x9b45dbc7f7c27b54,1';
+    this.HERO_SLIDES = ['images/drone-4.jpg', 'images/drone-8.jpg', 'images/drone-5.jpg', 'images/drone-3.jpg', 'images/drone-6.jpg'];
+    this.MAPS = 'https://www.google.com/maps/dir/?api=1&destination=111+W+Division+St+Evansville+IN+47710';
+    this.FB = 'https://www.facebook.com/p/The-Lloyd-Self-Storage-61550030625560/';
+    this.PHONE_TEL = 'tel:8129757867';
+    this.EMAIL = 'mailto:support@lloydstorage.com';
+
+    this.DOMAINS = [
+      { id: 'LloydStorage.com',                       h1: 'Clean, Secure Self Storage in Evansville',          title: 'The Lloyd Self Storage | Climate Controlled Storage in Evansville, IN', desc: 'Brand-new climate-controlled & drive-up self storage in Evansville, IN. Rent 100% online, 50% off your first 2 months. Units from $59/mo.' },
+      { id: 'LloydSelfStorage.com',                   h1: 'The Lloyd Self Storage — Evansville, IN',            title: 'The Lloyd Self Storage | Evansville, IN Storage Units', desc: 'The Lloyd Self Storage offers brand-new climate-controlled & drive-up units off the Lloyd Expressway. Rent online in minutes — units from $59/mo.' },
+      { id: 'evansvillestoragenearme.com',            h1: 'Storage Units Near You in Evansville, IN',          title: 'Storage Units Near Me in Evansville, IN | The Lloyd Self Storage', desc: 'Looking for storage units near you in Evansville? The Lloyd offers clean, secure, climate-controlled units. Rent online 24/7 — 50% off 2 months.' },
+      { id: 'evansvilleselfstoragenearme.com',        h1: 'Self Storage Near You in Evansville, IN',           title: 'Self Storage Near Me in Evansville, IN | The Lloyd Self Storage', desc: 'Self storage near you in Evansville, IN. Brand-new gated facility with climate-controlled & drive-up units. Rent 100% online — units from $59/mo.' },
+      { id: 'storageevansville.com',                  h1: 'Storage in Evansville, IN — Brand New & Secure',    title: 'Storage in Evansville, IN | The Lloyd Self Storage', desc: 'Brand-new, secure storage in Evansville, IN off the Lloyd Expressway. Climate-controlled & drive-up units, rentable online 24/7. 50% off 2 months.' },
+      { id: 'evansvilleclimatecontrolledstorage.com', h1: 'Climate Controlled Storage in Evansville, IN',      title: 'Climate Controlled Storage in Evansville, IN | The Lloyd Self Storage', desc: 'Climate-controlled storage in Evansville, IN with independent humidity control. Brand-new gated facility, rent online 24/7. Units from $59/mo.' },
+    ];
+
+    this.CLIMATE = [
+      { size: '5 × 5',   price: 59,  fits: 'Closet of boxes & seasonal items' },
+      { size: '5 × 10',  price: 79,  fits: 'Studio / 1-bedroom apartment' },
+      { size: '10 × 10', price: 119, fits: '2–3 bedroom home' },
+      { size: '10 × 15', price: 154, fits: '3 bedroom home + appliances' },
+      { size: '10 × 20', price: 179, fits: '4+ bedroom home or vehicles' },
+    ];
+    this.DRIVE = [
+      { size: '10 × 20', price: 149, fits: 'Drive-up — car, large home or business stock' },
+    ];
+
+    this.REVIEWS = [
+      { name: 'Christina W.', text: 'Great clean secure facility. Great rates and great customer service. I highly recommend.' },
+      { name: 'Todd D.',      text: 'New facility, responsive ownership, and good rates. Exactly what I was looking for.' },
+      { name: 'Christina F.', text: 'Safe, clean, and a great move-in special — booking online was so easy.' },
+      { name: 'Verified Renter', text: 'Process was easy and the site is nice and clean. Would rent here again.' },
+    ];
+
+    this.FAQS = [
+      { q: 'How do I rent a unit?', a: 'It is 100% online, 24/7. Pick your size, complete move-in, and you get your gate code and unit number instantly — no office visit or waiting required.' },
+      { q: 'What are the access hours?', a: 'Gate access is 6 AM–10 PM, seven days a week, with online rentals available any time of day or night.' },
+      { q: 'Are the units climate controlled?', a: 'Yes. Our interior units stay between 55–85°F year-round, with independent humidity control to protect your belongings from heat, cold and moisture. We also offer spacious 10×20 drive-up units.' },
+      { q: 'How secure is the facility?', a: 'The property is fully gated with electronic keypad access, individual entry codes, 60+ HD cameras, and bright LED lighting. It is a brand-new, well-maintained facility.' },
+      { q: 'Is there an on-site manager?', a: 'No office visit is needed — everything is handled online or by phone. Reach our bilingual team 6am - 10am 7 days a week at 812-975-7867. Or send us an email directly at support@lloydstorage.com' },
+      { q: 'What is included with my unit?', a: 'A brand-new lock comes free with every unit, and all rentals are month-to-month with no long-term contract or deposit.' },
+      { q: 'Do you rent U-Haul trucks?', a: 'Yes — as a U-Haul neighborhood dealer we offer moving trucks. Reserve online and pick up right here at 111 W Division St.' },
+      { q: 'How do I pay my bill?', a: 'Pay online or set up autopay through the secure U-Haul portal, or pay over the phone. Use the “Pay My Bill” link any time, or call 812-975-7867 6am - 10pm 7 days a week.' },
+    ];
+
+    this.PHOTOS = [
+      { src: 'images/wall-sign.jpg', cap: 'The Lloyd Self Storage — 111 W Division St, Evansville' },
+      { src: 'images/drone-4.jpg', cap: 'Aerial view of our Evansville facility' },
+      { src: 'images/gate-entrance.jpg', cap: 'Secure gated entry — fenced & video monitored' },
+      { src: 'images/exterior-door.jpg', cap: 'Bright, clean drive-up doors' },
+      { src: 'images/now-open.jpg', cap: 'Now open on the Lloyd Expressway' },
+      { src: 'images/drone-5.jpg', cap: 'Brand-new exterior storage units' },
+      { src: 'images/drone-3.jpg', cap: 'Wide, well-lit drive aisles' },
+      { src: 'images/expressway-flags.jpg', cap: 'Easy to spot from the Lloyd Expressway & Division St' },
+      { src: 'images/lloyd-8.jpg', cap: 'Bright, climate-controlled interior hallway' },
+      { src: 'images/lloyd-9.jpg', cap: 'Spacious interior storage aisle' },
+      { src: 'images/lloyd-10.jpg', cap: 'Clean, ready-to-rent interior unit (A106)' },
+      { src: 'images/signage-howto.jpg', cap: 'Scan, sign, and access your unit in minutes' },
+      { src: 'images/drone-7.jpg', cap: 'Interior climate-controlled unit' },
+      { src: 'images/drone-6.jpg', cap: 'Secure electronic gate access' },
+      { src: 'images/drone-8.jpg', cap: 'Aerial overview of the grounds' },
+    ];
+
+    // === Google Ads conversion labels ===
+    // Replace the part AFTER the slash with the conversion label from Google Ads
+    // (Goals → Conversions → your action → "use Google tag" → the value after AW-…/ ).
+    this.CONV_RESERVE = 'AW-18009464307/REPLACE_RESERVE_LABEL';
+    this.CONV_CALL    = 'AW-18009464307/REPLACE_CALL_LABEL';
+
+    this.VIDEO_ID = 'e97wUQeEGPA';
+    this.YT_THUMB = 'https://i.ytimg.com/vi/' + this.VIDEO_ID + '/maxresdefault.jpg';
+    this.YT_EMBED = 'https://www.youtube.com/embed/' + this.VIDEO_ID + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+    this.YT_WATCH = 'https://youtu.be/' + this.VIDEO_ID;
+
+    this.SCREEN_HASH = { home: '', sizes: '#sizes', dir: '#directions', photos: '#photos', map: '#unit-map', faq: '#faq' };
+    this.HASH_SCREEN = { '': 'home', '#home': 'home', '#sizes': 'sizes', '#directions': 'dir', '#photos': 'photos', '#unit-map': 'map', '#faq': 'faq' };
+    this.go = (s) => {
+      this.setState({ screen: s });
+      try {
+        var h = this.SCREEN_HASH[s] || '';
+        if (h) { if (window.location.hash !== h) window.location.hash = h; }
+        else { history.replaceState(null, '', window.location.pathname + window.location.search); }
+      } catch (e) {}
+      try { window.scrollTo(0, 0); } catch (e) {}
+    };
+  }
+
+  componentDidMount(){
+    this._t = setInterval(() => this.setState(s => ({ slide: (s.slide + 1) % this.HERO_SLIDES.length })), 5000);
+    try {
+      var host = (window.location.hostname || '').toLowerCase().replace(/^www\./, '');
+      var preview = host === '' || host === 'localhost' || host.indexOf('claudeusercontent') !== -1 || host.indexOf('127.0.0.1') !== -1;
+      var match = this.DOMAINS.find(function(d){ return d.id.toLowerCase() === host; });
+      if (match) {
+        this.setState({ domain: match.id });
+        document.title = match.title;
+        var md = document.querySelector('meta[name="description"]');
+        if (md) md.setAttribute('content', match.desc);
+      }
+      if (preview) this.setState({ showDemo: true });
+    } catch (e) {}
+    try {
+      var initial = this.HASH_SCREEN[(window.location.hash || '').toLowerCase()];
+      if (initial && initial !== 'home') this.setState({ screen: initial });
+      this._onHash = () => {
+        var sc = this.HASH_SCREEN[(window.location.hash || '').toLowerCase()];
+        if (sc) { this.setState({ screen: sc }); try { window.scrollTo(0, 0); } catch (e) {} }
+      };
+      window.addEventListener('hashchange', this._onHash);
+    } catch (e) {}
+    try {
+      this._onClick = (e) => {
+        var a = e.target && e.target.closest ? e.target.closest('a') : null;
+        if (!a || typeof window.gtag !== 'function') return;
+        var href = a.getAttribute('href') || '';
+        if (href.indexOf('Self-Storage-near-Evansville') !== -1) {
+          window.gtag('event', 'conversion', { send_to: this.CONV_RESERVE });
+        } else if (href.indexOf('tel:') === 0) {
+          window.gtag('event', 'conversion', { send_to: this.CONV_CALL });
+        }
+      };
+      document.addEventListener('click', this._onClick);
+    } catch (e) {}
+  }
+  componentWillUnmount(){
+    clearInterval(this._t);
+    if (this._onHash) window.removeEventListener('hashchange', this._onHash);
+    if (this._onClick) document.removeEventListener('click', this._onClick);
+  }
+
+  star(size){
+    return React.createElement('svg', { width: size, height: size, viewBox: '0 0 24 24', fill: '#FFC11E', key: Math.random() },
+      React.createElement('path', { d: 'M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z' }));
+  }
+  stars(n, size){ const a = []; for (let i = 0; i < n; i++) a.push(this.star(size)); return a; }
+  half(p){ var h = p / 2; return (h % 1 === 0) ? String(h) : h.toFixed(2); }
+  withSale(list){ var self = this; return list.map(function(u){ return Object.assign({}, u, { sale: self.half(u.price) }); }); }
+
+  renderVals() {
+    const s = this.state;
+    const dom = this.DOMAINS.find(d => d.id === s.domain) || this.DOMAINS[0];
+    const lbItem = (s.lb != null) ? this.PHOTOS[s.lb] : null;
+    const photos = this.PHOTOS.map((p, i) => ({ src: p.src, cap: p.cap, open: () => this.setState({ lb: i }) }));
+    const heroImgs = this.HERO_SLIDES.map((src, i) => ({ src, op: i === s.slide ? 1 : 0 }));
+
+    return {
+      isHome: s.screen === 'home', isSizes: s.screen === 'sizes', isDir: s.screen === 'dir',
+      isPhotos: s.screen === 'photos', isMap: s.screen === 'map', isFaq: s.screen === 'faq', isUnitMap: s.screen === 'unitmap',
+      heroImgs,
+
+      h1: dom.h1, domainId: s.domain, domains: this.DOMAINS,
+      climateUnits: this.withSale(this.CLIMATE), driveUnits: this.withSale(this.DRIVE),
+      reviews: this.REVIEWS, faqs: this.FAQS, photos,
+
+      goldStars: this.stars(5, 16), goldStarsLg: this.stars(5, 28),
+
+      UHAUL: this.UHAUL, PAY: this.PAY, MAPS: this.MAPS, FB: this.FB,
+      PHONE_TEL: this.PHONE_TEL, EMAIL: this.EMAIL,
+
+      goHome: () => this.go('home'), goSizes: () => this.go('sizes'), goDir: () => this.go('dir'),
+      goPhotos: () => this.go('photos'), goMap: () => this.go('map'), goFaq: () => this.go('faq'), goUnitMap: () => this.go('unitmap'),
+
+      openP0: () => this.setState({ lb: 0 }), openP1: () => this.setState({ lb: 1 }),
+      openP2: () => this.setState({ lb: 2 }), openP3: () => this.setState({ lb: 3 }),
+      openP4: () => this.setState({ lb: 4 }),
+
+      lbOpen: s.lb != null, lbSrc: lbItem ? lbItem.src : '', lbCap: lbItem ? lbItem.cap : '',
+      lbClose: () => this.setState({ lb: null }),
+      lbPrev: () => this.setState(st => ({ lb: (st.lb - 1 + this.PHOTOS.length) % this.PHOTOS.length })),
+      lbNext: () => this.setState(st => ({ lb: (st.lb + 1) % this.PHOTOS.length })),
+
+      onDomainChange: (e) => this.setState({ domain: e.target.value }),
+      showDemo: !!s.showDemo,
+      GOOGLE: this.GOOGLE,
+      YT_THUMB: this.YT_THUMB, YT_EMBED: this.YT_EMBED, YT_WATCH: this.YT_WATCH,
+      videoOn: !!s.videoOn, videoNotOn: !s.videoOn, playVideo: () => this.setState({ videoOn: true }),
+    };
+  }
+}
+</script>
+</body>
+</html>
